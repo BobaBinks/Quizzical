@@ -61,3 +61,64 @@ section.quiz{
 
 }
 
+.answers > button{
+  border: 2px solid #4D5B9E;
+  border-radius: 8px;
+  padding: 3px 8px;
+  background-color: #F5F7FB;
+  margin-right: 0.75em;
+  color: #293264;
+  font-family: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.answers > button.selected{
+  background-color: #D6DBF5;
+  border-color: #D6DBF5;
+}
+
+.answers > button.correct{
+background-color: #94D7A2;
+}
+
+.answers > button.wrong{
+background-color: #F8BCBC;
+}
+
+
+.question{
+  padding: 2em 0;
+  border-bottom: 2px solid #DBDEF0;
+}
+
+.results{
+  align-self: center;
+  display: flex;
+  gap: 1em;
+  align-items: center;
+  justify-content: center;
+}
+
+.results > button.main-btn{
+  background-color: #4D5B9E;
+  border-radius: 10px;
+  border: none;
+  color: white;
+  font-family: inherit;
+  font-weight: bold;
+  padding: 11px 20px;
+  align-self: center;
+  margin-block: 20px;
+  cursor: pointer;
+  position: relative;
+}
+.results > button.main-btn:active {
+  background-color: #293264;
+}
+
+.results > button.main-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none; /* Prevents :hover and :active styles from triggering */
+}
